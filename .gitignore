@@ -6,3 +6,9 @@ node_modules/
 
 # data for testing api
 dummyData.js
+
+# project details
+projectOverview.md
+
+# Frontend for now
+frontend/

@@ -1,10 +1,12 @@
 import express from 'express';
 import mongoose from 'mongoose';
 import dotenv from 'dotenv';
+import cors from 'cors';
 
 dotenv.config();
 const app = express();
 app.use(express.json());
+app.use(cors({ origin: 'http://localhost:5173' }));
 const PORT = process.env.PORT;
 
 mongoose.connect(process.env.MONGO_URI).then(() => console.log('Connected to DB')).catch(error => console.log('could not connect to db: ', error));
